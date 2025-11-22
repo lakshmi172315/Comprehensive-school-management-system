@@ -1,0 +1,265 @@
+<html>
+<head>
+    <link rel="icon" type="image/png" href="pictures/logo.jpg">
+    <script>
+        let titleText = "WHITE ROOM COURSES PAGE. ";
+        let index = 0;
+
+        function animateTitle() {
+            document.title = titleText.substring(index) + titleText.substring(0, index);
+            index = (index + 1) % titleText.length;
+            setTimeout(animateTitle, 250);
+        }
+
+        animateTitle();
+    </script>
+    
+</head>
+<body>
+    <style>
+        .nav {
+            display: flex;
+            justify-content: center;
+            padding: 25px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 25px;
+            margin: 0 15px;
+            position: relative;
+        }
+        .nav a::after {
+            content: "";
+            display: brown;
+            height: 3px;
+            width: 0;
+            background-color: #00ffee;
+            transition: width 0.3s;
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+        }
+        .nav a:hover::after {
+            width: 100%;
+        }
+        .nav{
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 0px;
+            position: relative;
+            width: 100%;
+            
+        }
+    </style>
+    <div class="nav">
+        <a href="home.html" style="color: black;">Home</a>
+        <a href="about.html" style="color: black;">About Us</a>
+        <a href="admission.html" style="color: black;">Admission</a>
+        <a href="courses.html" style="color: black;">Courses</a>
+        <a href="events.html" style="color: black;">Events & Announcements</a>
+        <a href="contact.html" style="color: black;">Contact Us</a>
+    </div>
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+    
+        body {
+            background-image: url('pictures/school hallway.jpg'); /* Replace with your image */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: black;
+            text-align: center;
+        }
+    
+        /* Animated Heading */
+        .hero {
+            font-size: 50px;
+            font-weight: bold;
+            text-align: center;
+            overflow: hidden;
+            border-right: 3px solid aqua;
+            white-space: nowrap;
+            width: 0;
+            animation: typing 4s steps(30, end) forwards;
+            text-shadow: 0 0 20px aqua;
+            margin-top: 50px;
+        }
+    
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+    
+        /* Course Grid */
+        .courses-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+    
+        .course-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 10px white;
+            transition: transform 0.3s, box-shadow 0.3s;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+    
+        .course-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #ffcc00;
+        }
+    
+        .course-card::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #ffaa00, #ff00ff);
+            bottom: 0;
+            left: 0;
+            transition: height 0.3s;
+        }
+    
+        .course-card:hover::after {
+            height: 15px;
+        }
+    
+        /* Call-to-Action Button */
+        .cta-button {
+            background-color: #ffcc00;
+            color: black;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            margin-top: 20px;
+            transition: 0.4s;
+        }
+    
+        .cta-button:hover {
+            background-color: #ffaa00;
+            transform: scale(1.1);
+        }
+    
+        /* Footer */
+        .footer {
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+        }
+    
+        .footer h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px white;
+        }
+    
+        .footer p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+    </style>
+    <style>
+        /* Footer Styles */
+        .footer {
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+            
+        }
+
+        .footer h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px white;
+        }
+        .footer p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        /* Icons */
+        .footer i {
+            color: #ffcc00;
+            margin-right: 8px;
+        }
+
+        /* Opening Hours */
+        .hours {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+    <!-- Hero Section -->
+<div class="hero">&#128218; Explore Our Courses &#127891;</div>
+
+<!-- Courses Section -->
+<div class="courses-container">
+    <div class="course-card">&#x1F31F; L.K.G & U.K.G - Play & Learn</div>
+    <div class="course-card">&#128214; Grade 1 - Fundamental Learning</div>
+    <div class="course-card">&#128218; Grade 2 - Language & Math</div>
+    <div class="course-card">&#129518; Grade 3 - Basic Science & Social</div>
+    <div class="course-card">&#128269; Grade 4 - STEM & Literacy</div>
+    <div class="course-card">&#127757; Grade 5 - Interactive Learning</div>
+    <div class="course-card">&#128202; Grade 6 - Logical Reasoning</div>
+    <div class="course-card">&#128300; Grade 7 - Science & Math Concepts</div>
+    <div class="course-card">&#128214; Grade 8 - Advanced Subjects</div>
+    <div class="course-card">&#128218; Grade 9 - Foundation for Board Exams</div>
+    <div class="course-card">&#127891; Grade 10 - Board Exam Preparation</div>
+    <div class="course-card">&#128300; Grade 11 - Science Stream</div>
+    <div class="course-card">&#128188; Grade 11 - Commerce Stream</div>
+    <div class="course-card">&#129514; Grade 12 - Science + Practical Learning</div>
+    <div class="course-card">&#128176; Grade 12 - Business & Finance</div>
+    <div class="course-card">&#128640;  Extracurricular Activities</div>
+    <style>
+        .courses-container{
+            color: black;
+        }
+    </style>
+</div>
+ 
+    <!-- Footer -->
+    <div class="footer">
+        <h3>&#128205; White Room School</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 G.G.STREET,G NAGAR, CHENNAI, INDIA </p>
+        <p><i class="fas fa-phone-alt"></i> +91 9940673320</p>
+        <p><i class="fas fa-envelope"></i> info@whiteroomschool.com</p>
+
+        <div class="hours">
+            <p><i class="fas fa-clock"></i> Opening Hours: Monday - Friday (8:00 AM - 4:00 PM)</p>
+            <p><i class="fas fa-clock"></i> Saturday (9:00 AM - 2:00 PM) | Sunday: Closed</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="pictures/logo.jpg">
+    <title>WHITE ROOM APPLICATION FORM.</title>
+    <style>
+        /* Reset Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        /* Background */
+        body {
+            background: url('pictures/admission1.jpg') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        /* Form Container */
+        .form-container {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+            width: 450px;
+            color: white;
+            text-align: center;
+        }
+
+        .form-container h2 {
+            color: #ffaa00;
+            margin-bottom: 15px;
+        }
+
+        /* Form Steps */
+        .form-step {
+            display: none;
+        }
+
+        .form-step.active {
+            display: block;
+        }
+
+        /* Form Fields */
+        .form-group {
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+        }
+
+        textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        /* Navigation Buttons */
+        .form-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 10px 15px;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn-next {
+            background: #ffaa00;
+            color: black;
+        }
+
+        .btn-next:hover {
+            background: white;
+        }
+
+        .btn-prev {
+            background: gray;
+            color: white;
+        }
+
+        .btn-prev:hover {
+            background: darkgray;
+        }
+
+        .btn-submit {
+            background: #e1e10c;
+            color: white;
+            width: 50%;
+        }
+
+        .btn-submit:hover {
+            background: #f40303;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Multi-Step Application Form -->
+    <div class="form-container">
+        <h2>Apply Now</h2>
+
+        <form id="applicationForm" action="schoolform.php" method="post">
+
+            <!-- Step 1: Personal Information -->
+            <div class="form-step active">
+                <div class="form-group">
+                    <input placeholder="FULL NAME" type="text" required name="stdname">
+                </div>
+                <div class="form-group">
+                    <input placeholder="DATE OF BIRTH(DD/MM/YYYY)" type="date" name="dob">
+                </div>
+
+                <div class="form-group">
+                    <input placeholder="EMAIL" type="email" required name="email">
+                </div>
+
+                <div class="form-group">
+                    <input placeholder="MOBILE NO." type="tel" required name="mobileno">
+                </div>
+
+                <div class="form-group">
+                    <input placeholder="ADHAAR CARD NO." type="text" required name="adhaarno">
+                </div>
+
+                <div class="form-navigation">
+                    <button type="button" class="btn btn-next">Next &#10145;</button>
+                </div>
+            </div>
+
+            <!-- Step 2: Course & Grade Selection -->
+            <div class="form-step">
+                <div class="form-group">
+                    <label>Grade Applying For:</label>
+                    <select required name="grades">
+                        <option value="L.K.G">L.K.G</option>
+                        <option value="U.K.G">U.K.G</option>
+                        <option value="1st Grade">1st Grade</option>
+                        <option value="2nd Grade">2nd Grade</option>
+                        <option value="3rd Grade">3rd Grade</option>
+                        <option value="4th Grade">4th Grade</option>
+                        <option value="5th Grade">5th Grade</option>
+                        <option value="6th Grade">6th Grade</option>
+                        <option value="7th Grade">7th Grade</option>
+                        <option value="8th Grade">8th Grade</option>
+                        <option value="9th Grade">9th Grade</option>
+                        <option value="10th Grade">10th Grade</option>
+                        <option value="11th Grade">11th Grade</option>
+                        <option value="12th Grade">12th Grade</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Preferred Course:</label>
+                    <select required name="groups">
+                        <option value="NIL">NIL</option>
+                        <option value="Science">COMPUTER SCIENCE</option>
+                        <option value="Biology">BIOLOGY</option>
+                        <option value="Buisness Maths">BUSISNESS MATHS</option>
+                        <option value="computer application">COMPUTER APPLICATION</option>
+                    </select>
+                </div>
+
+                <div class="form-navigation">
+                    <button type="button" class="btn btn-prev">&#11013; Back</button>
+                    <button type="button" class="btn btn-next">Next &#10145;</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Address & Submission -->
+            <div class="form-step">
+                <div class="form-group">
+                    <input placeholder="Address" type="text" name="address" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" placeholder="Parent/Guardian Name:" name="Parent/GuardianName" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="number" placeholder="Parent/Guardian Contact:" name="Parent/GuardianContact" required>
+                </div>
+
+                <div class="form-navigation">
+                    <button type="button" class="btn btn-prev">&#11013; Back</button>
+                    <button type="submit" class="btn btn-submit">Submit Application &#9989;</button>
+                </div>
+            </div>
+
+        </form>
+    </div>
+
+    <script>
+        const steps = document.querySelectorAll('.form-step');
+        let currentStep = 0;
+
+        function showStep(step) {
+            steps.forEach((s, index) => {
+                s.classList.toggle('active', index === step);
+            });
+        }
+
+        document.querySelectorAll('.btn-next').forEach(button => {
+            button.addEventListener('click', () => {
+                currentStep++;
+                showStep(currentStep);
+            });
+        });
+
+        document.querySelectorAll('.btn-prev').forEach(button => {
+            button.addEventListener('click', () => {
+                currentStep--;
+                showStep(currentStep);
+            });
+        });
+
+        document.getElementById('applicationForm').addEventListener('submit', function (event) {
+            alert('Application Submitted Successfully! 🎉');
+        });
+
+    </script>
+
+</body>
+
+</html>

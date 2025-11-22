@@ -1,0 +1,266 @@
+<html>
+<head>
+    <link rel="icon" type="image/png" href="pictures/logo.jpg">
+    <script>
+        let titleText = "WHITE ROOM ADMISSION PAGE. ";
+        let index = 0;
+
+        function animateTitle() {
+            document.title = titleText.substring(index) + titleText.substring(0, index);
+            index = (index + 1) % titleText.length;
+            setTimeout(animateTitle, 250);
+        }
+
+        animateTitle();
+    </script>
+</head>
+<body>
+    <style>
+    .nav {
+        display: flex;
+        justify-content: center;
+        padding: 25px;
+    }
+    .nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 25px;
+        margin: 0 15px;
+        position: relative;
+    }
+    .nav a::after {
+        content: "";
+        display: brown;
+        height: 3px;
+        width: 0;
+        background-color: #00ffee;
+        transition: width 0.3s;
+        position: absolute;
+        left: 0;
+        bottom: -5px;
+    }
+    .nav a:hover::after {
+        width: 100%;
+    }
+    .nav{
+        background: rgba(247, 246, 246, 0.6); /* Semi-transparent black background */
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 0px;
+        position: relative;
+        width: 100%;
+        
+    }
+</style>
+<div class="nav">
+    <a href="home.html" style="color: black;">Home</a>
+    <a href="about.html" style="color: black;">About Us</a>
+    <a href="admission.html" style="color: black;">Admission</a>
+    <a href="courses.html" style="color: black;">Courses</a>
+    <a href="events.html" style="color: black;">Events & Announcements</a>
+    <a href="contact.html" style="color: black;">Contact Us</a>
+</div>
+    <style>
+        /* Page Background */
+        body {
+            background: url('pictures/admission1.jpg') no-repeat center center fixed;
+            background-size: cover;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+        }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            height: 50vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            background: rgba(0, 0, 0, 0.6);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* Admission Section */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 40px;
+            margin: 50px auto 50px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+            animation: slideUp 2.5s ease-in-out;
+        }
+
+        h1 {
+            color: #0f0e0d;
+            text-shadow: 0 0 10px #f0efed, 0 0 20px #fff;
+        }
+
+        .cta-button {
+            background-color: #ffcc00;
+            color: black;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            margin-top: 20px;
+            transition: 0.4s;
+        }
+
+        .cta-button:hover {
+            background-color: #ffaa00;
+            transform: scale(1.1);
+        }
+
+        /* Admission Steps */
+        .steps {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .step-box {
+            width: 250px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px white;
+            transition: 0.3s;
+        }
+
+        .step-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #ffcc00;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+    </style>
+    <!-- Hero Section -->
+    <div class="hero" style="color: black;">
+        <h1>&#128204; Admissions Open-Join White Room School Today! &#127891;</h1>
+    </div>
+    <!-- Admission Content -->
+    <div class="container">
+        <h2>&#127919; Why Choose White Room School?</h2>
+        <p style="justify-content: center;">
+            Simple & Professional
+            <br>
+            &#9989; Enroll Today, Shape Tomorrow
+            <br>
+            &#9989; Your Future Begins Here
+            <br>
+            &#9989; Seamless Admissions, Bright Futures
+            <br>
+            &#9989; Start Your Journey with Us
+            <br>
+            &#9989; Unlock Opportunities, Join Now
+            <br>
+            Engaging & Modern
+            <br>
+            &#128640; Apply. Admit. Achieve.
+            <br>
+            &#127919; One Click to Your Dream Course
+            <br>
+            &#127891; Admissions Made Simple
+            <br>
+            &#128226; Don’t Wait, Elevate!
+            <br>
+            &#128273; Your Key to Success Starts Here
+            <br>
+            &#127919; Urgency & Action-Oriented
+            <br>
+            &#128293; Limited Seats, Apply Now!
+            <br>
+            &#128339; Time is Ticking – Enroll Today!
+            <br>
+            &#128682; Doors Closing Soon – Secure Your Spot!
+            <br>
+            &#x1F31F; Be the Next Success Story!
+        </p>
+
+        <h2>&#128203; Admission Process:</h2>
+        <div class="steps">
+            <div class="step-box">&#9989; Step 1: Fill Online/Offline Form</div>
+            <div class="step-box">&#9989; Step 2: Submit Documents</div>
+            <div class="step-box">&#9989; Step 3: Attend Interaction Session</div>
+            <div class="step-box">&#9989; Step 4: Admission Confirmation</div>
+        </div>
+
+        <h2>&#128206; Required Documents:</h2>
+        <p>Birth Certificate | Previous Report Card | Passport-size Photos | Parent's ID Proof</p>
+
+        <h2>&#128197; Admission Deadline: Limited Seats Available – Apply Now!</h2>
+
+        <button class="cta-button"><a href="applynow.html">Apply Now</a></button>
+    </div>
+    <style>
+        /* Footer Styles */
+        .footer {
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+            
+        }
+
+        .footer h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px white;
+        }
+        .footer p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        /* Icons */
+        .footer i {
+            color: #ffcc00;
+            margin-right: 8px;
+        }
+
+        /* Opening Hours */
+        .hours {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- Footer -->
+    <div class="footer">
+        <h3>&#128205; White Room School</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 G.G.STREET,G NAGAR, CHENNAI, INDIA </p>
+        <p><i class="fas fa-phone-alt"></i> +91 9940673320</p>
+        <p><i class="fas fa-envelope"></i> info@whiteroomschool.com</p>
+
+        <div class="hours">
+            <p><i class="fas fa-clock"></i> Opening Hours: Monday - Friday (8:00 AM - 4:00 PM)</p>
+            <p><i class="fas fa-clock"></i> Saturday (9:00 AM - 2:00 PM) | Sunday: Closed</p>
+    </div>
+
+</body>
+</html>

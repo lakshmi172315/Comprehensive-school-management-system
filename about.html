@@ -1,0 +1,262 @@
+<html>
+<head>
+    <link rel="icon" type="image/png" href="pictures/logo.jpg">
+    <script>
+        let titleText = "WHITE ROOM ABOUT PAGE. ";
+        let index = 0;
+
+        function animateTitle() {
+            document.title = titleText.substring(index) + titleText.substring(0, index);
+            index = (index + 1) % titleText.length;
+            setTimeout(animateTitle, 250);
+        }
+
+        animateTitle();
+    </script>
+</head>
+<body>
+    <div class="nav">
+        <a href="home.html" style="color: black;">Home</a>
+        <a href="about.html" style="color: black;">About Us</a>
+        <a href="admission.html" style="color: black;">Admission</a>
+        <a href="courses.html" style="color: black;">Courses</a>
+        <a href="events.html" style="color: black;">Events & Announcements</a>
+        <a href="contact.html" style="color: black;">Contact Us</a>
+    </div>
+    <style>
+        .nav {
+            display: flex;
+            justify-content: center;
+            padding: 25px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 25px;
+            margin: 0 15px;
+            position: relative;
+        }
+        .nav a::after {
+            content: "";
+            display: brown;
+            height: 3px;
+            width: 0;
+            background-color: #00ffee;
+            transition: width 0.3s;
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+        }
+        .nav a:hover::after {
+            width: 100%;
+        }
+        .nav{
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 0px;
+            position: relative;
+            width: 100%;
+            
+        }
+    </style>
+    
+    <style>
+        /* Page Styling */
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* About Us Section */
+        .about-section {
+            padding: 50px 20px;
+            max-width: 900px;
+            margin: auto;
+            background: rgba(255, 255, 255, 0.1); /* Transparent Background */
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+        }
+
+        .about-section h2 {
+            font-size: 36px;
+            color: #ffcc00; /* Gold color */
+            text-shadow: 0 0 10px #ffcc00;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .about-section p {
+            font-size: 18px;
+            line-height: 1.6;
+            margin: 15px 0;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* Key Features */
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .feature-box {
+            width: 250px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.2); /* Transparent Box */
+            border-radius: 10px;
+            box-shadow: 0 0 10px white;
+            font-size: 16px;
+            font-weight: bold;
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .feature-box:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #ff0000;
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+    <div class="about-section" style="color: white;">
+        <h2>About White Room School</h2>
+        <p style="justify-content: center;">&#127891;&#10024;
+            &#x31;&#xFE0F;&#x20E3; "Education is not just about learning, it's about transforming futures! At White Room School, we empower students to dream, achieve, and lead."
+            <br>
+            &#x32;&#xFE0F;&#x20E3; "Where young minds shine brighter! We shape the leaders of tomorrow with knowledge, creativity, and confidence."
+            <br>
+            &#x33;&#xFE0F;&#x20E3; "A school where innovation meets tradition! We blend modern education with strong values to create well-rounded achievers."
+            <br>
+            &#x34;&#xFE0F;&#x20E3;  "Unlock your potential, embrace learning, and become the best version of yourself – Welcome to White Room School!"
+            <br>
+            &#x35;&#xFE0F;&#x20E3; "More than just a school – a family that nurtures excellence, curiosity, and success."
+            <br>
+            &#x36;&#xFE0F;&#x20E3; "We don’t just teach, we inspire! Our passionate educators make learning exciting, meaningful, and life-changing."
+            <br>
+            &#x37;&#xFE0F;&#x20E3; "Small steps today, giant leaps tomorrow! We build a foundation for success in academics, leadership, and personal growth."
+            <br>
+            &#x38;&#xFE0F;&#x20E3; "Every child is unique, and so is our approach to education – personalized, engaging, and future-ready!"
+            <br>
+            &#x39;&#xFE0F;&#x20E3; "Knowledge, discipline, and creativity – the three pillars of White Room School. We prepare students to conquer the world!"
+            <br>
+            &#x31;&#x30;&#xFE0F;&#x20E3;  "A school that feels like home, an education that lasts a lifetime!"
+            <br>
+            </p>
+            <style>
+                .about-section {
+                            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+                            color: white;
+                            text-align: center;
+                            padding: 20px;
+                            margin-top: 30px;
+                            position: relative;
+                            width: 100%;
+        
+                        }
+            </style>
+
+        <h3>Why Choose Us?</h3>
+        <div class="features">
+            <div class="feature-box">&#9989; Expert Faculty</div>
+            <div class="feature-box">&#9989; Advanced Curriculum</div>
+            <div class="feature-box">&#9989; State-of-the-Art Facilities</div>
+            <div class="feature-box">&#9989; Extracurricular Activities</div>
+            <div class="feature-box">&#9989; Safe & Supportive Environment</div>
+        </div>
+    </div>
+    <style>
+        /* Full-Page Background */
+        body {
+            background-image: url('pictures/library1.jpg'); /* Replace with your image */
+            background-size: cover; /* Covers the full screen */
+            background-position: center; /* Centers the image */
+            background-repeat: no-repeat; /* Prevents repetition */
+            /*background-attachment: fixed; /* Keeps the image fixed while scrolling */
+            color: white;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Centered Content */
+        .content {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            background: rgba(0, 0, 0, 0.5); /* Dark overlay for better text visibility */
+            width: 100%;
+        }
+
+        .content h1 {
+            font-size: 50px;
+            text-shadow: 0 0 10px white;
+        }
+
+        .content p {
+            font-size: 20px;
+            font-weight: 300;
+        }
+    </style>
+    <style>
+        /* Footer Styles */
+        .footer {
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+            
+        }
+
+        .footer h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px white;
+        }
+        .footer p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        /* Icons */
+        .footer i {
+            color: #ffcc00;
+            margin-right: 8px;
+        }
+
+        /* Opening Hours */
+        .hours {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- Footer -->
+    <div class="footer">
+        <h3>&#128205; White Room School</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 G.G.STREET,G NAGAR, CHENNAI, INDIA </p>
+        <p><i class="fas fa-phone-alt"></i> +91 9940673320</p>
+        <p><i class="fas fa-envelope"></i> info@whiteroomschool.com</p>
+
+        <div class="hours">
+            <p><i class="fas fa-clock"></i> Opening Hours: Monday - Friday (8:00 AM - 4:00 PM)</p>
+            <p><i class="fas fa-clock"></i> Saturday (9:00 AM - 2:00 PM) | Sunday: Closed</p>
+    </div> 
+</body>
+</html>

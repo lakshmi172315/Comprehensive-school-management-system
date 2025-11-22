@@ -1,0 +1,261 @@
+<html>
+<head>
+    <link rel="icon" type="image/png" href="pictures/logo.jpg">
+    <script>
+        let titleText = "WHITE ROOM EVENT & ANNOUNCEMENTS PAGE. ";
+        let index = 0;
+
+        function animateTitle() {
+            document.title = titleText.substring(index) + titleText.substring(0, index);
+            index = (index + 1) % titleText.length;
+            setTimeout(animateTitle, 250);
+        }
+
+        animateTitle();
+    </script>
+</head>
+<body>
+    <style>
+        .nav {
+            display: flex;
+            justify-content: center;
+            padding: 25px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 25px;
+            margin: 0 15px;
+            position: relative;
+        }
+        .nav a::after {
+            content: "";
+            display: brown;
+            height: 3px;
+            width: 0;
+            background-color: #00ffee;
+            transition: width 0.3s;
+            position: absolute;
+            left: 0;
+            bottom: -5px;    
+        }
+        .nav a:hover::after {
+            width: 100%;
+        }
+        .nav{
+            background: rgba(251, 249, 249, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 0px;
+            position: relative;
+            width: 100%;
+            
+        }
+    </style>
+    <div class="nav">
+        <a href="home.html" style="color: black;">Home</a>
+        <a href="about.html" style="color: black;">About Us</a>
+        <a href="admission.html" style="color: black;">Admission</a>
+        <a href="courses.html" style="color: black;">Courses</a>
+        <a href="events.html" style="color: black;">Events & Announcements</a>
+        <a href="contact.html" style="color: black;">Contact Us</a>
+    </div>
+    <style>
+        /* General Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-image: url('pictures/sports.avif'); /* Replace with your image */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: black;
+            text-align: center;
+        }
+
+        /* Animated Heading */
+        .hero {
+            font-size: 50px;
+            font-weight: bold;
+            text-align: center;
+            overflow: hidden;
+            border-right: 3px solid gold;
+            white-space: nowrap;
+            width: 0;
+            animation: typing 4s steps(30, end) forwards;
+            text-shadow: 0 0 20px white;
+            margin-top: 50px;
+        }
+
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        /* Event Grid */
+        .events-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .event-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 10px white;
+            transition: transform 0.3s, box-shadow 0.3s;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .event-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px #ffcc00;
+        }
+
+        .event-card::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, #ffaa00, #ff00ff);
+            bottom: 0;
+            left: 0;
+            transition: height 0.3s;
+        }
+
+        .event-card:hover::after {
+            height: 15px;
+        }
+
+        /* Call-to-Action Button */
+        .cta-button {
+            background-color: #ffcc00;
+            color: black;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            margin-top: 20px;
+            transition: 0.4s;
+        }
+
+        .cta-button:hover {
+            background-color: #ffaa00;
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        .footer {
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+        }
+
+        .footer h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px white;
+        }
+
+        .footer p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <div class="hero"> &#128226; Upcoming Events & Announcements &#127881;</div>
+
+    <!-- Events Section -->
+    <div class="events-container">
+        <div class="event-card">&#128197; Science Fair </div>
+        <div class="event-card"> &#127942; Sports Meet </div>
+        <div class="event-card">&#127917; Cultural Fest </div>
+        <div class="event-card"> &#128218;Parent-Teacher Meeting </div>
+        <div class="event-card">&#127891; Graduation Ceremony </div>
+        <div class="event-card"> &#128226; Admissions Open for 2025-26</div>
+    </div>
+    <style>
+        .events-container{
+            color: black;
+        }
+    </style>
+
+    <h2>&#128197; Stay Updated with Our Events!</h2>
+    <button class="cta-button" onclick="window.location.href='admission.html'">Join Now</button>
+
+    <style>
+        /* Footer Styles */
+        .footer {
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+            
+        }
+
+        .footer h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px white;
+        }
+        .footer p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+        /* Icons */
+        .footer i {
+            color: #ffcc00;
+            margin-right: 8px;
+        }
+
+        /* Opening Hours */
+        .hours {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- Footer -->
+    <div class="footer">
+        <h3>&#128205; White Room School</h3>
+        <p><i class="fas fa-map-marker-alt"></i> 123 G.G.STREET,G NAGAR, CHENNAI, INDIA </p>
+        <p><i class="fas fa-phone-alt"></i> +91 9940673320</p>
+        <p><i class="fas fa-envelope"></i> info@whiteroomschool.com</p>
+
+        <div class="hours">
+            <p><i class="fas fa-clock"></i> Opening Hours: Monday - Friday (8:00 AM - 4:00 PM)</p>
+            <p><i class="fas fa-clock"></i> Saturday (9:00 AM - 2:00 PM) | Sunday: Closed</p>
+    </div>
+
+</body>
+</html>

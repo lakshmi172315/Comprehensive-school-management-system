@@ -1,0 +1,320 @@
+<html>
+<head>
+    <link rel="icon" type="image/png" href="pictures/logo.jpg">
+    <script>
+        let titleText = "WHITE ROOM EDUCATION. ";
+        let index = 0;
+
+        function animateTitle() {
+            document.title = titleText.substring(index) + titleText.substring(0, index);
+            index = (index + 1) % titleText.length;
+            setTimeout(animateTitle, 250);
+        }
+
+        animateTitle();
+    </script>
+</head>
+<body>
+     <style>
+            .typing-container {
+                font-size: 50px;
+                font-weight: bold;
+                text-align: center;
+                overflow: hidden;
+                border-right: 3px solid gold;
+                white-space: nowrap;
+                width: 0;
+                animation: typing 4s steps(30, end) forwards;
+            }
+    
+            @keyframes typing {
+                from { width: 0; }
+                to { width: 100%; }
+            }
+        </style>
+    <h1 class="typing-container" style="color: white;"> &#128161; Welcome to White Room School &#128161;</h1>
+    <style>
+        .neon-text {
+            font-size: 50px;
+            font-weight: bold;
+            text-align: center;
+            color: white;
+            text-shadow: 0 0 25px #3c3a3c09, 0 0 50px #363536, 0 0 100px #323132;
+        }
+        body {
+            background-color: black;
+            color: white;
+        }
+    </style>
+    <style>
+        .nav {
+            display: flex;
+            justify-content: center;
+            padding: 25px;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 25px;
+            margin: 0 15px;
+            position: relative;
+        }
+        .nav a::after {
+            content: "";
+            display: brown;
+            height: 3px;
+            width: 0;
+            background-color: #00ffee;
+            transition: width 0.3s;
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+        }
+        .nav a:hover::after {
+            width: 100%;
+        }
+        .nav{
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+            
+        }
+    </style>
+    <div class="nav">
+        <a href="home.html" style="color: black;">Home</a>
+        <a href="about.html" style="color: black;">About Us</a>
+        <a href="admission.html" style="color: black;">Admission</a>
+        <a href="courses.html" style="color: black;">Courses</a>
+        <a href="events.html" style="color: black;">Events & Announcements</a>
+        <a href="contact.html" style="color: black;">Contact Us</a>
+    </div>
+    <style>
+        /* Background Animation */
+        @keyframes backgroundAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* General Styling */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            color: black; /* Changed text color to black */
+            text-align: center;
+            background: linear-gradient(-45deg, #d3d3d3, #f0f0f0, #bdbdbd, #e0e0e0);
+            background-size: 400% 400%;
+            animation: backgroundAnimation 10s infinite alternate;
+        }
+
+        /* Neon Heading */
+        .neon-text {
+            font-size: 50px;
+            font-weight: bold;
+            text-shadow: 0 0 20px #ffcc00, 0 0 40px #ffcc00;
+            margin-top: 60px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* Animated Paragraph */
+        .animated-text {
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 80%;
+            margin: 20px auto;
+            text-align: justify;
+            padding: 20px;
+            background: rgba(9, 9, 9, 0.7);
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 2s forwards;
+        }
+
+        /* Navigation Buttons */
+        .button-container {
+            margin-top: 30px;
+        }
+
+        .neon-button {
+            background-color: transparent;
+            border: 2px solid black; /* Changed border to black */
+            color: black; /* Changed button text to black */
+            padding: 15px 25px;
+            font-size: 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            margin: 10px;
+            text-shadow: 0 0 10px #ffcc00;
+            transition: 0.4s ease-in-out;
+        }
+
+        .neon-button:hover {
+            box-shadow: 0 0 20px black, 0 0 40px black;
+            transform: scale(1.1);
+        }
+
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Fade-in Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+    </style>
+        <!-- Animated Paragraph -->
+        <p class="animated-text" >
+            Education is not just about books and classrooms; it's about exploring, growing, and achieving dreams. At White Room School, we nurture young minds with a blend of knowledge, creativity, and technology to prepare them for the future.
+            <br>
+            &#x1F31F; Why Choose White Room School? &#x1F31F;
+            <br>
+            &#128218; Holistic Learning - We focus on academic excellence while fostering creativity, leadership, and problem-solving skills.
+            <br>
+            &#127891; Expert Faculty - Our highly trained teachers inspire, guide, and mentor students toward success.
+            <br>
+            &#127979; World-Class Infrastructure - Smart classrooms, modern labs, and a well-stocked library enhance the learning experience.
+            <br>
+            &#128161;  Innovative Curriculum - Our interactive and project-based learning keeps students engaged and motivated.
+            <br>
+            &#127912; Extracurricular Activities - From sports and arts to coding and robotics, we encourage students to explore their passions.
+            <br>
+            &#127757; Global Perspective - International exchange programs, advanced research projects, and language studies give students a competitive edge.
+            <br>
+            &#65039; Safe & Supportive Environment - We ensure a secure campus, disciplined learning, and emotional well-being for every student.
+            <br>
+            &#128187; Technology-Driven Education - Smart boards, digital assessments, and AI-powered learning make education more effective and fun.
+            <br>
+            &#128640; Future-Ready Students - We don't just teach subjects; we prepare leaders, innovators, and problem solvers for the modern world.
+            <br>
+            &#127894; Success Stories - Our alumni excel in Ivy League universities, top companies, and leadership positions worldwide.
+            <br>
+            &#127807; Eco-Friendly Campus - We promote green initiatives, sustainability projects, and environmental awareness in our students.
+            <br>
+            &#128279; Strong Parent-Teacher Collaboration - We believe in open communication between parents and teachers to ensure every child’s success.
+            <br>
+            &#128214; A Legacy of Excellence - With years of dedication and innovation, White Room School has set a benchmark in education.
+            <br>
+            &#127942; Your Future Starts Here! - Join us and experience a journey of knowledge, creativity, and endless possibilities.
+            <br>
+            &#127776; “Education is not just learning facts, but training the mind to think.” - Albert Einstein
+            <br>
+            &#128226; Enroll Now and Become a Part of the White Room School Family! &#127891; &#10024;
+             
+        </p>
+        <style>
+            /* Full-Page Background */
+            body {
+                background-image: url('pictures/front.webp'); /* Replace with your image */
+                background-size: cover; /* Covers the full screen */
+                background-position: center; /* Centers the image */
+                background-repeat: no-repeat; /* Prevents repetition */
+                /*background-attachment: fixed; /* Keeps the image fixed while scrolling */
+                color: white;
+                text-align: center;
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+            }
+    
+            /* Centered Content */
+            .content {
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+                background: rgba(0, 0, 0, 0.5); /* Dark overlay for better text visibility */
+                width: 100%;
+            }
+    
+            .content h1 {
+                font-size: 50px;
+                text-shadow: 0 0 10px white;
+            }
+    
+            .content p {
+                font-size: 20px;
+                font-weight: 300;
+            }
+        </style>
+         
+    <style>
+        /* Footer Styles */
+        .footer {
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent black background */
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+            position: relative;
+            width: 100%;
+            
+        }
+
+        .footer h3 {
+            margin-bottom: 10px;
+            font-size: 22px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px white;
+        }
+
+        .footer p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        /* Icons */
+        .footer i {
+            color: #ffcc00;
+            margin-right: 8px;
+        }
+
+        /* Opening Hours */
+        .hours {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+    </style>
+        <!-- Font Awesome for Icons -->
+        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    
+        <!-- Footer Section -->
+        <div class="footer">
+            <h3>&#128205;  White Room School</h3>
+            <p><i class="fas fa-map-marker-alt"></i> 123 G.G.STREET,G NAGAR, CHENNAI, INDIA </p>
+            <p><i class="fas fa-phone-alt"></i> +91 9940673320</p>
+            <p><i class="fas fa-envelope"></i> info@whiteroomschool.com</p>
+    
+            <div class="hours">
+                <p><i class="fas fa-clock"></i> Opening Hours: Monday - Friday (8:00 AM - 4:00 PM)</p>
+                <p><i class="fas fa-clock"></i> Saturday (9:00 AM - 2:00 PM) | Sunday: Closed</p>
+            </div>
+        </div>
+    </body>
+</html>
